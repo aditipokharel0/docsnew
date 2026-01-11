@@ -1,0 +1,228 @@
+{
+  "source_base_path": "C:/Users/Aditi pokharel/source/repos/ase-boose-assignment-aditipokharel0/BOOSEapp",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.DrawingState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.DrawingState.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.DrawingState",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.DrawingState.yml\" sourcestartlinenumber=\"1\">Stores the current drawing pen position and colour.\nUsed for unit testing moveto/drawto behaviour.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Form1.yml\" sourcestartlinenumber=\"1\">Main Windows Forms UI for running BOOSE programs, showing output, and drawing to the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.DrawingStateTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.DrawingStateTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.DrawingStateTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.DrawingStateTests.yml\" sourcestartlinenumber=\"1\">Contains unit tests for the <xref href=\"BOOSEapp.DrawingState\" data-throw-if-not-resolved=\"false\"></xref> class\nto verify position updates during move and draw operations.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.InterpreterControlFlowTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.InterpreterControlFlowTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.InterpreterControlFlowTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.InterpreterControlFlowTests.yml\" sourcestartlinenumber=\"1\">Unit tests for BOOSE interpreter control flow statements,\nincluding if/else branching, while loops, and for loops.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.InterpreterDrawingTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.InterpreterDrawingTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.InterpreterDrawingTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.InterpreterDrawingTests.yml\" sourcestartlinenumber=\"1\">Unit tests for BOOSE interpreter drawing commands and pen position updates.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.InterpreterMethodsTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.InterpreterMethodsTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.InterpreterMethodsTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.InterpreterMethodsTests.yml\" sourcestartlinenumber=\"1\">Unit tests for BOOSE interpreter method support (definition, call, return value, and scope).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.InterpreterVariablesTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.InterpreterVariablesTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.InterpreterVariablesTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.InterpreterVariablesTests.yml\" sourcestartlinenumber=\"1\">Unit tests for BOOSE interpreter variable support (int, real, boolean, arrays, and write output).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.Test1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.Test1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.Test1",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.Test1.yml\" sourcestartlinenumber=\"1\">Placeholder test class used for basic test project validation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
